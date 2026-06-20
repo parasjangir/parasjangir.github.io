@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paras Jangir — AI Engineer & Data Scientist</title>
+  <meta name="description" content="Paras Jangir — AI Engineer & Data Scientist. I build production-grade AI systems, RAG apps, and ML pipelines that deliver measurable impact." />
+  <meta name="theme-color" content="#05060f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Paras Jangir — AI Engineer & Data Scientist" />
+  <meta property="og:description" content="Production-grade AI systems, RAG apps, and ML pipelines." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Decorative layers -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aurora aurora-1" aria-hidden="true"></div>
+  <div class="bg-aurora aurora-2" aria-hidden="true"></div>
+  <div class="bg-aurora aurora-3" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">paras<span class="grad-text">.</span>jangir</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">about</a></li>
+        <li><a href="#education">education</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#certifications">certs</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <a href="Paras_Jangir_Resume.pdf" download class="nav-resume">Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">about</a>
+    <a href="#education">education</a>
+    <a href="#experience">experience</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#certifications">certifications</a>
+    <a href="#contact">contact</a>
+    <a href="Paras_Jangir_Resume.pdf" download class="mobile-resume">Download Resume</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for AI / Data Science internships
+      </div>
+      <h1 class="hero-name reveal">Paras<br/><span class="grad-text grad-anim">Jangir</span></h1>
+      <h2 class="hero-title reveal">
+        <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-sub reveal">
+        BCA (Hons) Data Science · Sri Balaji University, Pune. I build
+        <strong>production-grade AI systems</strong> — RAG apps, ML pipelines, and from-scratch
+        deep-learning models — that ship and deliver measurable impact.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary magnetic">
+          <span>View Projects</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost magnetic">Get in Touch</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/parasjangir" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/parasjr" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://kaggle.com/parasrohliwal" target="_blank" rel="noopener" aria-label="Kaggle">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v13.948l6.04-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.034.33z"/></svg>
+        </a>
+        <a href="mailto:parasjangir1609@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.9.732-1.636 1.636-1.636h.749L12 11.73l9.615-7.91h.749c.904 0 1.636.736 1.636 1.636z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="code-card" id="codeCard">
+        <div class="code-glow"></div>
+        <div class="code-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-filename">profile.py</span>
+        </div>
+        <pre class="code-body"><span class="kw">class</span> <span class="cls">ParasJangir</span>:
+    role    = <span class="str">"AI Engineer & Data Scientist"</span>
+    degree  = <span class="str">"BCA (Hons) Data Science"</span>
+    cgpa    = <span class="num">7.74</span>
+
+    stack = [<span class="str">"Python"</span>, <span class="str">"PyTorch"</span>, <span class="str">"RAG"</span>,
+             <span class="str">"scikit-learn"</span>, <span class="str">"Streamlit"</span>]
+
+    flagships = [<span class="str">"PitchIQ"</span>, <span class="str">"Aurum"</span>,
+                 <span class="str">"SpectraDet"</span>, <span class="str">"MedAI"</span>]
+
+    <span class="kw">def</span> <span class="fn">mission</span>(self):
+        <span class="kw">return</span> <span class="str">"Ship AI that matters."</span></pre>
+      </div>
+      <div class="float-chip chip-1">0.875 ROC-AUC</div>
+      <div class="float-chip chip-2">RAG · LLMs</div>
+      <div class="float-chip chip-3">⚡ from scratch</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal">01 — About</div>
+      <h2 class="section-title reveal">Who I <span class="grad-text">Am</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="reveal">
+            I'm a Data Science & AI Engineering student at Sri Balaji University, Pune, with
+            hands-on industry experience as a Data Analyst Intern. I build <strong>end-to-end
+            intelligent systems</strong> — from raw-data ETL pipelines to deployed ML APIs and
+            production RAG assistants.
+          </p>
+          <p class="reveal">
+            My focus is the full stack of applied AI: <strong>data engineering, feature
+            engineering, model training, retrieval-augmented generation, and deployment</strong>.
+            I've shipped a calibrated ML win-predictor on 296K+ records, a multilingual gold &amp;
+            silver RAG chatbot, a safety-first medical triage assistant, and a from-scratch
+            FFT-enhanced object detector in PyTorch.
+          </p>
+          <p class="reveal">
+            I'm seeking a <strong>Data Science or AI Engineering internship</strong> where I can
+            turn data into measurable, real-world business impact.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card glass-card reveal">
+            <span class="stat-num grad-text" data-count="7.74" data-decimals="2">0</span>
+            <span class="stat-sup">/10</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-card glass-card reveal">
+            <span class="stat-num grad-text" data-count="3">0</span>
+            <span class="stat-sup">mo</span>
+            <span class="stat-label">Internship</span>
+          </div>
+          <div class="stat-card glass-card reveal">
+            <span class="stat-num grad-text" data-count="8">0</span>
+            <span class="stat-sup">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card glass-card reveal">
+            <span class="stat-num grad-text" data-count="5">0</span>
+            <span class="stat-sup">+</span>
+            <span class="stat-label">Flagship Builds</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech marquee -->
+      <div class="marquee reveal" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span>
+          <span>RAG</span><span>ChromaDB</span><span>FastAPI</span><span>Streamlit</span>
+          <span>Pandas</span><span>NumPy</span><span>SQL</span><span>Power BI</span>
+          <span>Plotly</span><span>Docker</span><span>Git</span><span>LLMs</span>
+          <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span>
+          <span>RAG</span><span>ChromaDB</span><span>FastAPI</span><span>Streamlit</span>
+          <span>Pandas</span><span>NumPy</span><span>SQL</span><span>Power BI</span>
+          <span>Plotly</span><span>Docker</span><span>Git</span><span>LLMs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label reveal">02 — Education</div>
+      <h2 class="section-title reveal">Academic <span class="grad-text">Background</span></h2>
+      <div class="edu-grid">
+        <div class="edu-card glass-card spotlight reveal">
+          <div class="edu-top">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-date">2023 — 2027</div>
+          </div>
+          <h3 class="edu-degree">BCA (Hons) — Data Science</h3>
+          <p class="edu-school">Sri Balaji University, Pune</p>
+          <p class="edu-desc">
+            Honours specialization in Data Science & AI. Currently in my third year, building
+            production-grade ML and AI systems alongside coursework. CGPA <strong>7.74 / 10</strong>.
+          </p>
+          <div class="edu-cgpa">
+            <div class="cgpa-bar"><span style="width: 77.4%"></span></div>
+            <span class="cgpa-label">7.74 / 10 CGPA</span>
+          </div>
+        </div>
+
+        <div class="edu-side">
+          <div class="coursework glass-card spotlight reveal">
+            <h3>Relevant Coursework</h3>
+            <div class="course-tags">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">Statistics & Probability</span>
+              <span class="tag">Data Structures & Algorithms</span>
+              <span class="tag">DBMS · SQL</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">Big Data Analytics</span>
+              <span class="tag">Python Programming</span>
+            </div>
+          </div>
+          <div class="focus-card glass-card spotlight reveal">
+            <h3>Focus Areas</h3>
+            <ul class="focus-list">
+              <li><span class="focus-dot"></span>Applied Machine Learning & MLOps</li>
+              <li><span class="focus-dot"></span>Retrieval-Augmented Generation (RAG)</li>
+              <li><span class="focus-dot"></span>Computer Vision & Deep Learning</li>
+              <li><span class="focus-dot"></span>Multilingual / Low-resource NLP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label reveal">03 — Experience</div>
+      <h2 class="section-title reveal">Work <span class="grad-text">Experience</span></h2>
+      <div class="timeline">
+        <div class="timeline-item glass-card spotlight reveal">
+          <div class="timeline-left">
+            <div class="timeline-date">Apr 2025 — Jun 2025</div>
+            <div class="timeline-type">Internship</div>
+          </div>
+          <div class="timeline-divider">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-right">
+            <h3 class="timeline-role">Data Analyst Intern</h3>
+            <p class="timeline-company">CodingEra Software Pvt Ltd &nbsp;·&nbsp; Pune, Maharashtra</p>
+            <ul class="timeline-bullets">
+              <li>Performed data cleaning, transformation, and exploratory data analysis (EDA) on real-world business datasets using Microsoft Excel and Power BI to surface actionable insights.</li>
+              <li>Designed and developed interactive Power BI dashboards to communicate key trends, KPIs, and data-driven business recommendations to stakeholders.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Power BI</span>
+              <span class="tag">Excel</span>
+              <span class="tag">EDA</span>
+              <span class="tag">Data Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">04 — Skills</div>
+      <h2 class="section-title reveal">Tech <span class="grad-text">Stack</span></h2>
+      <div class="skills-grid">
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>Languages</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>Python</div>
+            <div class="skill-item"><span class="skill-dot"></span>SQL · PostgreSQL</div>
+            <div class="skill-item"><span class="skill-dot"></span>R</div>
+            <div class="skill-item"><span class="skill-dot"></span>JavaScript · HTML · CSS</div>
+          </div>
+        </div>
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>AI / ML</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>scikit-learn</div>
+            <div class="skill-item"><span class="skill-dot"></span>TensorFlow · PyTorch</div>
+            <div class="skill-item"><span class="skill-dot"></span>NLP · TF-IDF · NLTK</div>
+            <div class="skill-item"><span class="skill-dot"></span>Pandas · NumPy</div>
+          </div>
+        </div>
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>Generative AI</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>RAG · Vector Search</div>
+            <div class="skill-item"><span class="skill-dot"></span>ChromaDB · Embeddings</div>
+            <div class="skill-item"><span class="skill-dot"></span>LLMs (Claude, Llama, GPT)</div>
+            <div class="skill-item"><span class="skill-dot"></span>Prompt Engineering</div>
+          </div>
+        </div>
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>Data & BI</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>Power BI · Tableau</div>
+            <div class="skill-item"><span class="skill-dot"></span>Plotly · Matplotlib · Seaborn</div>
+            <div class="skill-item"><span class="skill-dot"></span>Microsoft Excel</div>
+            <div class="skill-item"><span class="skill-dot"></span>EDA · Statistical Modeling</div>
+          </div>
+        </div>
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>Engineering</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>FastAPI · Flask</div>
+            <div class="skill-item"><span class="skill-dot"></span>Streamlit</div>
+            <div class="skill-item"><span class="skill-dot"></span>Docker</div>
+            <div class="skill-item"><span class="skill-dot"></span>Git · GitHub</div>
+          </div>
+        </div>
+        <div class="skill-category glass-card spotlight reveal">
+          <h3>Core Concepts</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span>Machine Learning</div>
+            <div class="skill-item"><span class="skill-dot"></span>Deep Learning</div>
+            <div class="skill-item"><span class="skill-dot"></span>Feature Engineering</div>
+            <div class="skill-item"><span class="skill-dot"></span>Model Deployment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">05 — Projects</div>
+      <h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
+      <div class="projects-grid">
+
+        <!-- PitchIQ -->
+        <article class="project-card glass-card spotlight tilt featured-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🏏</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/ipl-win-predictor" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="PitchIQ on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-flag">Flagship</div>
+          <h3 class="project-title">PitchIQ</h3>
+          <p class="project-sub">IPL Analytics Platform · ML Win Predictor</p>
+          <p class="project-desc">End-to-end IPL analytics platform on 296K+ ball-by-ball deliveries (2008–2026): a 14-page interactive Plotly app with team, player &amp; venue deep-dives, batter-vs-bowler battles, and a calibrated ML win-probability model — from raw-data ETL to a deployed Streamlit app.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">0.875</span><span class="metric-lbl">ROC-AUC</span></div>
+            <div class="metric-item"><span class="metric-val">296K</span><span class="metric-lbl">Deliveries</span></div>
+            <div class="metric-item"><span class="metric-val">14</span><span class="metric-lbl">Pages</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Plotly</span><span class="tag">Streamlit</span><span class="tag">Pandas</span>
+          </div>
+        </article>
+
+        <!-- Aurum -->
+        <article class="project-card glass-card spotlight tilt featured-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🪙</div>
+            <div class="project-links">
+              <a href="https://aurum22k.streamlit.app" target="_blank" rel="noopener" class="project-link" title="Live demo" aria-label="Aurum live demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M10 14L21 3M21 3h-7M21 3v7M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+              </a>
+              <a href="https://github.com/parasjangir/aurum-gold-silver-rag" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Aurum on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-flag">Flagship · Live</div>
+          <h3 class="project-title">Aurum</h3>
+          <p class="project-sub">Gold &amp; Silver RAG Intelligence</p>
+          <p class="project-desc">A from-scratch Retrieval-Augmented Generation chatbot for gold &amp; silver in India — grounded, cited answers powered by Llama 3.3 70B (Groq) + ChromaDB, live market bhav, and a <strong>deterministic</strong> price calculator. Multilingual: English, Hindi, Hinglish &amp; Marwari.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">70B</span><span class="metric-lbl">LLM</span></div>
+            <div class="metric-item"><span class="metric-val">4</span><span class="metric-lbl">Languages</span></div>
+            <div class="metric-item"><span class="metric-val">100%</span><span class="metric-lbl">Cited</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">RAG</span><span class="tag">Groq · Llama</span><span class="tag">ChromaDB</span><span class="tag">Embeddings</span><span class="tag">Streamlit</span>
+          </div>
+        </article>
+
+        <!-- SpectraDet -->
+        <article class="project-card glass-card spotlight tilt featured-card reveal">
+          <div class="project-header">
+            <div class="project-icon">🔬</div>
+            <div class="project-links">
+              <a href="https://parasjangir.github.io/spectradet/" target="_blank" rel="noopener" class="project-link" title="Live showcase" aria-label="SpectraDet showcase">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M10 14L21 3M21 3h-7M21 3v7M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+              </a>
+              <a href="https://github.com/parasjangir/spectradet" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="SpectraDet on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-flag">Flagship · Live</div>
+          <h3 class="project-title">SpectraDet</h3>
+          <p class="project-sub">FFT-Enhanced Object Detector · From Scratch</p>
+          <p class="project-desc">A compact (~2.5M-param) anchor-free object detector built entirely from scratch in PyTorch — no torchvision, no OpenCV. Custom FFT spectral module, SimOTA dynamic label assignment, and an IoU-guided loss, designed to detect objects in multi-degraded images (blur, noise, low-light).</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">2.5M</span><span class="metric-lbl">Params</span></div>
+            <div class="metric-item"><span class="metric-val">4.34×</span><span class="metric-lbl">Lighter</span></div>
+            <div class="metric-item"><span class="metric-val">21.7×</span><span class="metric-lbl">Fewer FLOPs</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">PyTorch</span><span class="tag">FFT</span><span class="tag">Deep Learning</span><span class="tag">SimOTA</span><span class="tag">Computer Vision</span>
+          </div>
+        </article>
+
+        <!-- MedAI -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🩺</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/medai" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="MedAI on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">MedAI v2</h3>
+          <p class="project-sub">Safety-First Medical Triage RAG</p>
+          <p class="project-desc">A source-grounded health triage &amp; literacy assistant (English + Hindi). A deterministic safety brain — red-flag detection &amp; L0–L3 triage — runs <strong>before</strong> any LLM. No autonomous prescribing; every answer is cited to WHO / NHS / MedlinePlus / ICMR.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">100%</span><span class="metric-lbl">Red-flag Recall</span></div>
+            <div class="metric-item"><span class="metric-val">35</span><span class="metric-lbl">Scenarios</span></div>
+            <div class="metric-item"><span class="metric-val">33</span><span class="metric-lbl">Tests</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">RAG</span><span class="tag">TF-IDF</span><span class="tag">Safety</span><span class="tag">Streamlit</span>
+          </div>
+        </article>
+
+        <!-- Fake News Detector -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🛡️</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/fake-news-detector" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Fake News Detector on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Fake News Detector</h3>
+          <p class="project-sub">Full-Stack NLP · Chrome Extension</p>
+          <p class="project-desc">Binary classification using TF-IDF vectorization and Logistic Regression, deployed via FastAPI, with a Chrome/Edge browser extension surfacing real-time verdicts and a live analytics dashboard.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">92.2%</span><span class="metric-lbl">Accuracy</span></div>
+            <div class="metric-item"><span class="metric-val">0.98</span><span class="metric-lbl">ROC-AUC</span></div>
+            <div class="metric-item"><span class="metric-val">~1ms</span><span class="metric-lbl">Inference</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">scikit-learn</span><span class="tag">NLTK</span><span class="tag">FastAPI</span><span class="tag">Docker</span>
+          </div>
+        </article>
+
+        <!-- KaratBook -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">💎</div>
+            <div class="project-links">
+              <span class="project-badge" title="Private business tool">Private</span>
+            </div>
+          </div>
+          <h3 class="project-title">KaratBook</h3>
+          <p class="project-sub">Jewellery Inventory &amp; Live Valuation</p>
+          <p class="project-desc">A data-engineering system for a real gold &amp; silver jewellery business: inventory + live market-rate valuation (the "AurumFlow" pipeline), profit-margin breakdowns, dead-stock detection, and a customer-facing luxury website with a transparent price calculator.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">Data Engineering</span><span class="tag">yfinance</span><span class="tag">Streamlit</span>
+          </div>
+        </article>
+
+        <!-- UpNext AI -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🤖</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="UpNext AI on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">UpNext AI</h3>
+          <p class="project-sub">Resume Analyzer &amp; Career Predictor</p>
+          <p class="project-desc">AI web app that analyzes uploaded resumes via NLP pipelines, matches skill profiles against job-role requirements, and predicts personalized career trajectories with actionable skill-gap insights.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Machine Learning</span><span class="tag">REST APIs</span>
+          </div>
+        </article>
+
+        <!-- Weather -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🌦️</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Weather Prediction on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Weather Prediction System</h3>
+          <p class="project-sub">ML Forecasting · Flask Deployment</p>
+          <p class="project-desc">Random Forest regression predicting temperature, humidity, and rainfall from historical meteorological data — deployed via Flask, with EDA, feature engineering, and hyperparameter optimization.</p>
+          <div class="project-tags">
+            <span class="tag">Random Forest</span><span class="tag">Flask</span><span class="tag">Pandas</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-label reveal">06 — Certifications</div>
+      <h2 class="section-title reveal">Credentials <span class="grad-text">&amp; Certs</span></h2>
+      <div class="certs-grid">
+        <div class="cert-card glass-card spotlight reveal">
+          <div class="cert-icon">📊</div>
+          <div>
+            <h3>Data Analytics Job Simulation</h3>
+            <p class="cert-issuer">Deloitte Australia (Forage)</p>
+            <p class="cert-desc">EDA · Power BI dashboards · Data cleaning · Forensic technology</p>
+          </div>
+        </div>
+        <div class="cert-card glass-card spotlight reveal">
+          <div class="cert-icon">🤖</div>
+          <div>
+            <h3>AI Fluency for Students</h3>
+            <p class="cert-issuer">Anthropic &nbsp;·&nbsp; May 2026</p>
+            <p class="cert-desc">Credential ID: 2f9fvkf3pi2z</p>
+          </div>
+        </div>
+        <div class="cert-card glass-card spotlight reveal">
+          <div class="cert-icon">🧠</div>
+          <div>
+            <h3>AI Fluency: Framework &amp; Foundations</h3>
+            <p class="cert-issuer">Anthropic &nbsp;·&nbsp; May 2026</p>
+            <p class="cert-desc">Credential ID: s3apa2fn9v4i</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">07 — Contact</div>
+      <h2 class="section-title reveal">Let's <span class="grad-text">Connect</span></h2>
+      <p class="contact-sub reveal">Open to Data Science &amp; AI Engineering internships. Drop me a message — I usually reply within a day.</p>
+
+      <div class="contact-layout">
+        <!-- Form -->
+        <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or idea…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit magnetic" id="formSubmit">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Direct links -->
+        <div class="contact-side">
+          <a href="mailto:parasjangir1609@gmail.com" class="contact-card glass-card spotlight reveal">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.9.732-1.636 1.636-1.636h.749L12 11.73l9.615-7.91h.749c.904 0 1.636.736 1.636 1.636z"/></svg>
+            <div><span class="cc-label">Email</span><span class="cc-val">parasjangir1609@gmail.com</span></div>
+          </a>
+          <a href="https://linkedin.com/in/parasjr" target="_blank" rel="noopener" class="contact-card glass-card spotlight reveal">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <div><span class="cc-label">LinkedIn</span><span class="cc-val">linkedin.com/in/parasjr</span></div>
+          </a>
+          <a href="https://github.com/parasjangir" target="_blank" rel="noopener" class="contact-card glass-card spotlight reveal">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            <div><span class="cc-label">GitHub</span><span class="cc-val">github.com/parasjangir</span></div>
+          </a>
+          <a href="https://kaggle.com/parasrohliwal" target="_blank" rel="noopener" class="contact-card glass-card spotlight reveal">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v13.948l6.04-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.034.33z"/></svg>
+            <div><span class="cc-label">Kaggle</span><span class="cc-val">kaggle.com/parasrohliwal</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; built by Paras Jangir &nbsp;·&nbsp; AI Engineer &amp; Data Scientist &nbsp;·&nbsp; Pune, India &nbsp;·&nbsp; <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
