@@ -114,8 +114,9 @@
     stack = [<span class="str">"Python"</span>, <span class="str">"PyTorch"</span>, <span class="str">"RAG"</span>,
              <span class="str">"scikit-learn"</span>, <span class="str">"Streamlit"</span>]
 
-    flagships = [<span class="str">"PitchIQ"</span>, <span class="str">"Aurum"</span>,
-                 <span class="str">"SpectraDet"</span>, <span class="str">"MedAI"</span>]
+    flagships = [<span class="str">"Kasauti"</span>, <span class="str">"PitchIQ"</span>,
+                 <span class="str">"Aurum"</span>, <span class="str">"SpectraDet"</span>,
+                 <span class="str">"MedAI"</span>]
 
     <span class="kw">def</span> <span class="fn">mission</span>(self):
         <span class="kw">return</span> <span class="str">"Ship AI that matters."</span></pre>
@@ -163,7 +164,7 @@
             <span class="stat-label">Internship</span>
           </div>
           <div class="stat-card glass-card reveal">
-            <span class="stat-num grad-text" data-count="8">0</span>
+            <span class="stat-num grad-text" data-count="11">0</span>
             <span class="stat-sup">+</span>
             <span class="stat-label">Projects</span>
           </div>
@@ -347,6 +348,30 @@
       <h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
       <div class="projects-grid">
 
+        <!-- Kasauti -->
+        <article class="project-card glass-card spotlight tilt featured-card reveal">
+          <div class="project-header">
+            <div class="project-icon">⚖️</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/kasauti" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Kasauti on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-flag">Flagship</div>
+          <h3 class="project-title">Kasauti</h3>
+          <p class="project-sub">Evaluation Harness for Tool-Using LLM Agents</p>
+          <p class="project-desc">Named for the touchstone a jeweller rubs gold against — the streak reveals the purity, the piece never does. Most agent evals score the final string and throw away how it got there. Kasauti grades the <strong>whole trace</strong>: answer, process (<em>did it call the tool, or guess?</em>) and restraint (<em>did it decline when it should have?</em>) — then sorts every failure into a mode that names its repair.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">8</span><span class="metric-lbl">Failure Modes</span></div>
+            <div class="metric-item"><span class="metric-val">66</span><span class="metric-lbl">Tests</span></div>
+            <div class="metric-item"><span class="metric-val">0</span><span class="metric-lbl">Keys Needed</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">LLM Agents</span><span class="tag">Evals</span><span class="tag">Observability</span><span class="tag">Tool Calling</span><span class="tag">Groq</span><span class="tag">Streamlit</span>
+          </div>
+        </article>
+
         <!-- PitchIQ -->
         <article class="project-card glass-card spotlight tilt featured-card reveal">
           <div class="project-header">
@@ -360,11 +385,11 @@
           <div class="project-flag">Flagship</div>
           <h3 class="project-title">PitchIQ</h3>
           <p class="project-sub">IPL Analytics Platform · ML Win Predictor</p>
-          <p class="project-desc">End-to-end IPL analytics platform on 296K+ ball-by-ball deliveries (2008–2026): a 14-page interactive Plotly app with team, player &amp; venue deep-dives, batter-vs-bowler battles, and a calibrated ML win-probability model — from raw-data ETL to a deployed Streamlit app.</p>
+          <p class="project-desc">End-to-end IPL analytics platform on 296K ball-by-ball deliveries across 19 seasons (2008–2026): a 10-page interactive Plotly app with team, player &amp; venue deep-dives, batter-vs-bowler battles, and a live chase win-probability model — raw-data ETL through to a running Streamlit app.</p>
           <div class="project-metrics">
             <div class="metric-item"><span class="metric-val">0.875</span><span class="metric-lbl">ROC-AUC</span></div>
             <div class="metric-item"><span class="metric-val">296K</span><span class="metric-lbl">Deliveries</span></div>
-            <div class="metric-item"><span class="metric-val">14</span><span class="metric-lbl">Pages</span></div>
+            <div class="metric-item"><span class="metric-val">10</span><span class="metric-lbl">Pages</span></div>
           </div>
           <div class="project-tags">
             <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Plotly</span><span class="tag">Streamlit</span><span class="tag">Pandas</span>
@@ -435,16 +460,17 @@
               </a>
             </div>
           </div>
+          <div class="project-flag">Flagship</div>
           <h3 class="project-title">MedAI v2</h3>
           <p class="project-sub">Safety-First Medical Triage RAG</p>
-          <p class="project-desc">A source-grounded health triage &amp; literacy assistant (English + Hindi). A deterministic safety brain — red-flag detection &amp; L0–L3 triage — runs <strong>before</strong> any LLM. No autonomous prescribing; every answer is cited to WHO / NHS / MedlinePlus / ICMR.</p>
+          <p class="project-desc">A source-grounded health triage assistant in English, Hindi and <strong>romanised Hinglish</strong> — the way most Indian users actually type. A deterministic safety brain — red-flag detection &amp; L0–L3 triage — runs <strong>before</strong> any LLM, so a possible heart attack escalates whether it arrives as "chest pain" or "seene me dard". Every answer cited to WHO / NHS / MedlinePlus / ICMR.</p>
           <div class="project-metrics">
             <div class="metric-item"><span class="metric-val">100%</span><span class="metric-lbl">Red-flag Recall</span></div>
-            <div class="metric-item"><span class="metric-val">35</span><span class="metric-lbl">Scenarios</span></div>
-            <div class="metric-item"><span class="metric-val">33</span><span class="metric-lbl">Tests</span></div>
+            <div class="metric-item"><span class="metric-val">49</span><span class="metric-lbl">Scenarios</span></div>
+            <div class="metric-item"><span class="metric-val">77</span><span class="metric-lbl">Tests</span></div>
           </div>
           <div class="project-tags">
-            <span class="tag">Python</span><span class="tag">RAG</span><span class="tag">TF-IDF</span><span class="tag">Safety</span><span class="tag">Streamlit</span>
+            <span class="tag">Python</span><span class="tag">RAG</span><span class="tag">TF-IDF</span><span class="tag">AI Safety</span><span class="tag">Multilingual</span><span class="tag">Streamlit</span>
           </div>
         </article>
 
@@ -468,6 +494,47 @@
           </div>
           <div class="project-tags">
             <span class="tag">scikit-learn</span><span class="tag">NLTK</span><span class="tag">FastAPI</span><span class="tag">Docker</span>
+          </div>
+        </article>
+
+        <!-- Kavach -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🛡️</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/kavach" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Kavach on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Kavach</h3>
+          <p class="project-sub">Attention Tracker · Chrome MV3 + FastAPI</p>
+          <p class="project-desc">A Chrome extension that records per-site attention as discrete segments, feeding a FastAPI backend that ingests them <strong>idempotently</strong> — a replayed batch cannot double-count, and sub-second noise is rejected at the boundary. Browsing data never leaves the machine.</p>
+          <div class="project-metrics">
+            <div class="metric-item"><span class="metric-val">39</span><span class="metric-lbl">Tests</span></div>
+            <div class="metric-item"><span class="metric-val">MV3</span><span class="metric-lbl">Manifest</span></div>
+            <div class="metric-item"><span class="metric-val">Local</span><span class="metric-lbl">Data</span></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">FastAPI</span><span class="tag">SQLModel</span><span class="tag">TypeScript</span><span class="tag">Chrome MV3</span><span class="tag">Privacy</span>
+          </div>
+        </article>
+
+        <!-- Web111 -->
+        <article class="project-card glass-card spotlight tilt reveal">
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+            <div class="project-links">
+              <a href="https://github.com/parasjangir/web111" target="_blank" rel="noopener" class="project-link" title="GitHub" aria-label="Web111 on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Web111 Solutions</h3>
+          <p class="project-sub">Client-Facing Agency Site</p>
+          <p class="project-desc">A production marketing site for a real web-development practice — React, Vite and Tailwind, built around actual client work rather than placeholder copy. Responsive, accessible, and deployed as a static bundle.</p>
+          <div class="project-tags">
+            <span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind</span><span class="tag">TypeScript</span>
           </div>
         </article>
 
